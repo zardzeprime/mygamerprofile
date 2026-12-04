@@ -1,5 +1,76 @@
 {
   "schemaVersion": 1,
   "sourcePolicy": "official-only",
-  "items": []
+  "items": [
+    {
+      "id": "auto-b5e0138db6a2",
+      "category": "announcement",
+      "publishedAt": "2026-12-04T15:00:00.000Z",
+      "titlePtBr": "VALORANT - Torneios de Comunidade - 04/12 a 10/12",
+      "summaryPtBr": "Participe dos torneios criados pela própria comunidade.",
+      "url": "https://playvalorant.com/pt-br/news/community/valorant-torneios-de-comunidade-04-12-a-10-12",
+      "sourceLabel": "VALORANT Brasil · Riot Games",
+      "sourceKind": "official-web"
+    },
+    {
+      "id": "auto-afc71cc78872",
+      "category": "patch",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "titlePtBr": "Atualização 13.11 do VALORANT",
+      "summaryPtBr": "Fortalecimentos na Warden e requisitos de TPM/inicialização segura chegando em breve para PC!",
+      "url": "https://playvalorant.com/pt-br/news/game-updates/valorant-patch-notes-13-11",
+      "sourceLabel": "VALORANT Brasil · Riot Games",
+      "sourceKind": "official-web"
+    },
+    {
+      "id": "auto-3e46aa2a4e0c",
+      "category": "announcement",
+      "publishedAt": "2026-11-27T15:00:00.000Z",
+      "titlePtBr": "VALORANT - Torneios de Comunidade - 27/11 a 03/12",
+      "summaryPtBr": "Participe dos torneios criados pela própria comunidade.",
+      "url": "https://playvalorant.com/pt-br/news/community/valorant-torneios-de-comunidade-27/11-a-03/12",
+      "sourceLabel": "VALORANT Brasil · Riot Games",
+      "sourceKind": "official-web"
+    },
+    {
+      "id": "auto-23400fb771d2",
+      "category": "announcement",
+      "publishedAt": "2026-11-20T15:00:00.000Z",
+      "titlePtBr": "VALORANT - Torneios de Comunidade - 20/11 a 26/11",
+      "summaryPtBr": "Participe dos torneios criados pela própria comunidade.",
+      "url": "https://playvalorant.com/pt-br/news/community/valorant-torneios-de-comunidade-20-11-a-26-11",
+      "sourceLabel": "VALORANT Brasil · Riot Games",
+      "sourceKind": "official-web"
+    },
+    {
+      "id": "auto-94c90924bae4",
+      "category": "announcement",
+      "publishedAt": "2026-11-13T15:00:00.000Z",
+      "titlePtBr": "VALORANT - Torneios de Comunidade - 13/11 a 19/11",
+      "summaryPtBr": "Participe dos torneios criados pela própria comunidade.",
+      "url": "https://playvalorant.com/pt-br/news/community/valorant-torneios-de-comunidade-13-11-a-19-11",
+      "sourceLabel": "VALORANT Brasil · Riot Games",
+      "sourceKind": "official-web"
+    },
+    {
+      "id": "auto-c332cbecad89",
+      "category": "patch",
+      "publishedAt": "2026-11-10T14:00:00.000Z",
+      "titlePtBr": "Atualização 13.10 do VALORANT",
+      "summaryPtBr": "Marcações de replays, novidades na Contenda Bugada, mudanças nas assistências e correções de bugs!",
+      "url": "https://playvalorant.com/pt-br/news/game-updates/valorant-patch-notes-13-10",
+      "sourceLabel": "VALORANT Brasil · Riot Games",
+      "sourceKind": "official-web"
+    },
+    {
+      "id": "auto-90a9abef37d7",
+      "category": "esports",
+      "publishedAt": "2025-09-04T18:00:00.000Z",
+      "titlePtBr": "Tudo o que você precisa saber: Champions Paris",
+      "summaryPtBr": "Partidas, formato, datas e muito mais!",
+      "url": "https://playvalorant.com/pt-br/news/esports/everything-you-need-to-know-champions-paris/",
+      "sourceLabel": "VALORANT Esports · Brasil",
+      "sourceKind": "official-web"
+    }
+  ]
 }
