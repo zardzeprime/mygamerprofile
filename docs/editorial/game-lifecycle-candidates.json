@@ -35,5 +35,93 @@
       ]
     }
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "valorant-patch-afc71cc78872",
+      "game": "valorant",
+      "kind": "patch",
+      "version": "13.11",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "title": "Atualização 13.11 do VALORANT",
+      "summary": "Fortalecimentos na Warden e requisitos de TPM/inicialização segura chegando em breve para PC!",
+      "url": "https://playvalorant.com/pt-br/news/game-updates/valorant-patch-notes-13-11",
+      "signals": [
+        {
+          "id": "maps",
+          "label": "map rotation / maps"
+        },
+        {
+          "id": "agents",
+          "label": "agents"
+        },
+        {
+          "id": "weapons",
+          "label": "weapons"
+        },
+        {
+          "id": "skins",
+          "label": "skins / cosmetics"
+        },
+        {
+          "id": "competitive",
+          "label": "competitive / ranked"
+        }
+      ],
+      "source": "Riot Games · VALORANT"
+    },
+    {
+      "id": "league-patch-d49e7e48020d",
+      "game": "league",
+      "kind": "patch",
+      "version": "26.24",
+      "publishedAt": "2026-12-08T19:00:00.000Z",
+      "title": "Notas da Atualização 26.24 do League of Legends",
+      "summary": "Boas-vindas à última Atualização de 2026!",
+      "url": "https://www.leagueoflegends.com/pt-br/news/game-updates/league-of-legends-patch-26-24-notes",
+      "signals": [
+        {
+          "id": "items",
+          "label": "items"
+        },
+        {
+          "id": "skins",
+          "label": "skins / chromas"
+        },
+        {
+          "id": "modes",
+          "label": "modes"
+        },
+        {
+          "id": "systems",
+          "label": "systems / gameplay"
+        }
+      ],
+      "source": "Riot Games · League of Legends"
+    },
+    {
+      "id": "league-ddragon-16.24.1",
+      "game": "league",
+      "kind": "data-dragon",
+      "version": "16.24.1",
+      "publishedAt": "2026-12-19T15:47:50.208Z",
+      "title": "Riot Data Dragon 16.24.1",
+      "summary": "A new Data Dragon version is available; champion/item/map payloads and image paths should be regression-checked.",
+      "url": "https://ddragon.leagueoflegends.com/api/versions.json",
+      "signals": [
+        {
+          "id": "champions",
+          "label": "champions"
+        },
+        {
+          "id": "items",
+          "label": "items"
+        },
+        {
+          "id": "assets",
+          "label": "official assets"
+        }
+      ],
+      "source": "Riot Data Dragon"
+    }
+  ]
 }
